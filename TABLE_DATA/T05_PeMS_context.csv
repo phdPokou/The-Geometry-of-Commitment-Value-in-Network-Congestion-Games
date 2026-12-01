@@ -1,0 +1,8 @@
+metric,count
+Historical rows,7165913
+Unique valid station-hours,7165895
+Stations,1318
+Duplicate keys,0
+Conditional models,952
+Positive within slopes,128
+Supported evaluation rows,3045034
